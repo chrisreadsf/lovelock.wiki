@@ -16,6 +16,8 @@ The user's GPS location is automatically pulled after the user agrees (with a ba
 
 The user may create a 'link' to another user by going to the webpage '/talks' and sharing the uniquely-generated URL link with their conversation partner.
 
+A user may deactivate a 'link' by clicking the 'stop this link' button or by leaving the page.
+
 ## Turn
 
 With two users linked, LoveLink creates a compass with turning instructions to guide each user in the direction of the other.
