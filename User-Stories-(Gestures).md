@@ -14,7 +14,7 @@ The user's GPS location is automatically pulled after the user agrees (with a ba
 
 ## Link
 
-The user may create a 'link' to another user by either typing in a name or phone number or going to the webpage '/talks' and sharing the uniquely-generated URL link with their conversation partner.
+The user may create a 'link' to another user by going to the webpage '/talks' and sharing the uniquely-generated URL link with their conversation partner.
 
 ## Turn
 
