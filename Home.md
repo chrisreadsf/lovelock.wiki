@@ -6,6 +6,6 @@ Here you'll find documentation on
 ### Database Schema
 ### React Components
 ### Routes
-## Technologies
+### Technologies
 ### User Gestures
 ### Wireframes
