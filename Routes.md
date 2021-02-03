@@ -28,6 +28,6 @@
 * '/api/talk/$(uniqueAddress}
     * delivers session and cute information
 * '/api/talk/$(uniqueAddress}/push-direction'
-    * pushes location and direction data to a live conversation
+    * pushes location and user direction data to a live conversation
 * '/api/talk/${uniqueAddress}/pull-direction'
-    * pulls location and direction data to a live conversation
+    * pulls location and user direction data to a live conversation
