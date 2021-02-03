@@ -1,6 +1,6 @@
 # Welcome to the lovelock wiki!
 
-Here you'll find documentation on:
+Here you'll find the lovelock documentation on:
 
 ### [Database Schema](https://github.com/rcreadii/lovelock/wiki/Database-Schema)
 ### [Features](https://github.com/rcreadii/lovelock/wiki/Features)
