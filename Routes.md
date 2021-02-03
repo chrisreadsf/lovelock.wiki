@@ -25,9 +25,9 @@
 * '/api/link'
     * adds session information for a user (please see database schema)
     * creates a new unique identifier and an associated live conversation (please see database schema)
-* '/api/talk/$(uniqueAddress}
+* '/api/talks/$(uniqueAddress}
     * delivers session and cute information
-* '/api/talk/$(uniqueAddress}/push-direction'
+* '/api/talks/$(uniqueAddress}/push-direction'
     * pushes location and user direction data to a live conversation
-* '/api/talk/${uniqueAddress}/pull-direction'
+* '/api/talks/${uniqueAddress}/pull-direction'
     * pulls location and user direction data to a live conversation
