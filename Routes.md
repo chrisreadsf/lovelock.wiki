@@ -23,9 +23,11 @@
 * '/api/user/signup'
     * creates new user
 * '/api/link'
-    * adds session information (please see database schema) for a user
+    * adds session information for a user (please see database schema)
     * creates a new unique identifier and an associated live conversation (please see database schema)
+* '/api/talk/$(uniqueAddress}
+    * delivers session and cute information
 * '/api/talk/$(uniqueAddress}/push-direction'
-    * pushes
+    * pushes location and direction data to a live conversation
 * '/api/talk/${uniqueAddress}/pull-direction'
-    * 
+    * pulls location and direction data to a live conversation
