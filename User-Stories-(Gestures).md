@@ -1,4 +1,4 @@
-# User Gestures
+# User Stories (Gestures)
 
 LoveLink pairs (links) two users by GPS location and magnetometer* data and tells them which direction to turn towards so they can look towards each other, from a world away.
 
