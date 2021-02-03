@@ -1,17 +1,17 @@
 # Routes
 
 ### Frontend
-* Home page: '/' and '/home'
+* '/' and '/home' (home page)
     * holds user profile information
     * links to `link` and `talks` pages
-* Login page: '/login'
+* '/login' (login page)
     * handles user login
-* Signup page: '/signup'
+* '/signup' (signup page)
     * handles user signup
-* Link page: '/link'
+* '/link' (link page)
     * prompts user for location
     * redirects to `talks` page
-* Talks page: '/talks'
+* '/talks' (talks page)
     * directs each user to turn to point in the direction of the other
     * shows the direction of the user
     * shows the direction of the other user
