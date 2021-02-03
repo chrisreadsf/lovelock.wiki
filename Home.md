@@ -2,10 +2,10 @@
 
 Here you'll find documentation on:
 
-### Features
-### Database Schema
-### React Components
-### Routes
-### Technologies
-### User Gestures
-### Wireframes
+### [Database Schema](https://github.com/rcreadii/lovelock/wiki/Database-Schema)
+### [Features](https://github.com/rcreadii/lovelock/wiki/Features)
+### [React Components](https://github.com/rcreadii/lovelock/wiki/React-Components)
+### [Routes](https://github.com/rcreadii/lovelock/wiki/Routes)
+### [Technologies](https://github.com/rcreadii/lovelock/wiki/Technologies)
+### [User Gestures](https://github.com/rcreadii/lovelock/wiki/User-Gestures)
+### [Wireframes](https://github.com/rcreadii/lovelock/wiki/Wireframes)
