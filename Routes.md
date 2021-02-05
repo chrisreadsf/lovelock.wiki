@@ -9,7 +9,7 @@
 * '/signup' (signup page)
     * handles user signup
 * '/link' (link page)
-    * prompts user for location
+    * prompts user for compass direction
     * redirects to `talks` page
 * '/talks' (talks page)
     * directs each user to turn to point in the direction of the other
