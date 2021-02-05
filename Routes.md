@@ -22,8 +22,9 @@
     * query to confirm user credentials
 * '/api/user/signup'
     * creates new user
-* '/api/link'
+* '/api/session'
     * adds session information for a user (please see database schema)
+* '/api/link'
     * creates a new unique identifier and an associated live conversation (please see database schema)
 * '/api/talks/$(uniqueAddress}
     * delivers session and cute information
